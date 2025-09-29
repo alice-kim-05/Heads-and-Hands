@@ -1,2 +1,2 @@
 # Heads-and-Hands
-мое решение кейса
+Telegram: @kimfivewithpluse
